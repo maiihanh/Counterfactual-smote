@@ -1,0 +1,7 @@
+72 task, 30 worker
+[1/72] breast_wisconsin_prog_10_seed1.csv 351s (tổng 358s)
+[2/72] breast_wisconsin_prog_10_seed0.csv 369s (tổng 375s)
+[3/72] breast_wisconsin_prog_10_seed2.csv 430s (tổng 437s)
+[4/72] breast_wisconsin_prog_25_seed1.csv 574s (tổng 949s)
+[5/72] breast_wisconsin_prog_25_seed0.csv 594s (tổng 953s)
+[6/72] breast_wisconsin_prog_25_seed2.csv 564s (tổng 1001s)

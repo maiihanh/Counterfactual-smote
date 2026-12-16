@@ -1,0 +1,12 @@
+72 task, 9 worker
+Traceback (most recent call last):
+  File "C:\Users\pmduc\CF SMOTE\reproduction\run_experiment.py", line 167, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\pmduc\CF SMOTE\reproduction\run_experiment.py", line 163, in main
+    print(f"[{i}/{len(tasks)}] {fname} {status} (t\u1ed5ng {time.time() - t0:.0f}s)", flush=True)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\pmduc\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u1ed5' in position 36: character maps to <undefined>

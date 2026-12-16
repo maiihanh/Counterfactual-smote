@@ -1,7 +1,4 @@
 .venv/
-original_repo/
-*.pdf
 __pycache__/
 .ipynb_checkpoints/
-*.log
 .env

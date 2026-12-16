@@ -1,0 +1,4 @@
+[submodule "original_repo"]
+	path = original_repo
+	url = https://github.com/gdalmeida99/CounterfactualSMOTE.git
+	ignore = untracked
