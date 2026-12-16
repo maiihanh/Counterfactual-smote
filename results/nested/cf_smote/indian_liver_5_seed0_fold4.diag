@@ -1,0 +1,2 @@
+dataset,pct,seed,fold,method,closer_maj,rel_dist,n
+indian_liver,0.05,0,4,Counterfactual SMOTE,0.0,3.192035204452416,2

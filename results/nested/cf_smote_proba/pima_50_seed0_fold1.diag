@@ -1,0 +1,2 @@
+dataset,pct,seed,fold,method,closer_maj,rel_dist,n
+pima,0.5,0,1,Counterfactual SMOTE,0.0,1.3609748245654,64

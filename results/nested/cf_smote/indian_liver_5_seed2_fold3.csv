@@ -1,0 +1,8 @@
+dataset,pct,seed,fold,method,classifier,config,inner_f1,f1,precision,recall,n_synth,failed
+indian_liver,0.05,2,3,Counterfactual SMOTE,LR,"{'k_neighbors': 2, 'strategy': 'flexible', 'opt_steps': 5, 'n_iter': 10}",0.5151515151515151,0.6,0.5,0.75,69,0
+indian_liver,0.05,2,3,Counterfactual SMOTE,DT,"{'k_neighbors': 5, 'strategy': 'flexible', 'opt_steps': 3, 'n_iter': 3}",0.373015873015873,0.4444444444444444,0.4,0.5,7,0
+indian_liver,0.05,2,3,Counterfactual SMOTE,XGBoost,"{'k_neighbors': 3, 'strategy': 'flexible', 'opt_steps': 10, 'n_iter': 5}",0.45079365079365075,0.3333333333333333,0.5,0.25,20,0
+indian_liver,0.05,2,3,Counterfactual SMOTE,RF,"{'k_neighbors': 2, 'strategy': 'flexible', 'opt_steps': 10, 'n_iter': 3}",0.38888888888888884,0.3333333333333333,0.5,0.25,21,0
+indian_liver,0.05,2,3,Counterfactual SMOTE,KNN,"{'k_neighbors': 2, 'strategy': 'flexible', 'opt_steps': 5, 'n_iter': 3}",0.45454545454545453,0.3333333333333333,0.5,0.25,21,0
+indian_liver,0.05,2,3,Counterfactual SMOTE,GNB,"{'k_neighbors': 2, 'strategy': 'strict', 'opt_steps': 3, 'n_iter': 10}",0.4713064713064713,0.3333333333333333,0.5,0.25,20,0
+indian_liver,0.05,2,3,Counterfactual SMOTE,MLP,"{'k_neighbors': 2, 'strategy': 'strict', 'opt_steps': 10, 'n_iter': 15}",0.5452380952380952,0.3333333333333333,0.5,0.25,40,0

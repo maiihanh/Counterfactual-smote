@@ -1,0 +1,99 @@
+dataset,pct,seed,fold,method,classifier,config,inner_f1,f1,precision,recall,n_synth,failed
+indian_liver,0.1,1,2,None,LR,{},0.2136752136752137,0.3333333333333333,0.5,0.25,0,0
+indian_liver,0.1,1,2,None,DT,{},0.4424010217113665,0.26666666666666666,0.2857142857142857,0.25,0,0
+indian_liver,0.1,1,2,None,XGBoost,{},0.49484004127966974,0.3333333333333333,0.5,0.25,0,0
+indian_liver,0.1,1,2,None,RF,{},0.4923890608875129,0.18181818181818182,0.3333333333333333,0.125,0,0
+indian_liver,0.1,1,2,None,KNN,{},0.40336134453781514,0.46153846153846156,0.6,0.375,0,0
+indian_liver,0.1,1,2,None,GNB,{},0.5545235638114895,0.3333333333333333,0.5,0.25,0,0
+indian_liver,0.1,1,2,None,MLP,{},0.5056022408963585,0.3333333333333333,0.5,0.25,0,0
+indian_liver,0.1,1,2,Random oversampling,LR,{},0.5262397291382799,0.3333333333333333,0.3,0.375,99,0
+indian_liver,0.1,1,2,Random oversampling,DT,{},0.3578643578643579,0.3076923076923077,0.4,0.25,99,0
+indian_liver,0.1,1,2,Random oversampling,XGBoost,{},0.5489262371615312,0.16666666666666666,0.25,0.125,99,0
+indian_liver,0.1,1,2,Random oversampling,RF,{},0.5097167325428195,0.18181818181818182,0.3333333333333333,0.125,99,0
+indian_liver,0.1,1,2,Random oversampling,KNN,{},0.4809523809523809,0.5882352941176471,0.5555555555555556,0.625,99,0
+indian_liver,0.1,1,2,Random oversampling,GNB,{},0.5087719298245614,0.3333333333333333,0.5,0.25,99,0
+indian_liver,0.1,1,2,Random oversampling,MLP,{},0.5312936124530327,0.375,0.375,0.375,99,0
+indian_liver,0.1,1,2,Random undersampling,LR,{},0.534949494949495,0.3157894736842105,0.2727272727272727,0.375,-99,0
+indian_liver,0.1,1,2,Random undersampling,DT,{},0.4666666666666667,0.4444444444444444,0.4,0.5,-99,0
+indian_liver,0.1,1,2,Random undersampling,XGBoost,{},0.42528510915607687,0.25,0.25,0.25,-99,0
+indian_liver,0.1,1,2,Random undersampling,RF,{},0.5187916026625704,0.47058823529411764,0.4444444444444444,0.5,-99,0
+indian_liver,0.1,1,2,Random undersampling,KNN,{},0.5617528735632185,0.5714285714285714,0.46153846153846156,0.75,-99,0
+indian_liver,0.1,1,2,Random undersampling,GNB,{},0.5268869061972511,0.42857142857142855,0.5,0.375,-99,0
+indian_liver,0.1,1,2,Random undersampling,MLP,{},0.5004748338081672,0.3333333333333333,0.3,0.375,-99,0
+indian_liver,0.1,1,2,SMOTE,LR,{'k_neighbors': 3},0.5407925407925408,0.23529411764705882,0.2222222222222222,0.25,99,0
+indian_liver,0.1,1,2,SMOTE,DT,{'k_neighbors': 5},0.42153846153846153,0.375,0.375,0.375,99,0
+indian_liver,0.1,1,2,SMOTE,XGBoost,{'k_neighbors': 5},0.5662575410859163,0.5714285714285714,0.6666666666666666,0.5,99,0
+indian_liver,0.1,1,2,SMOTE,RF,{'k_neighbors': 5},0.5628019323671497,0.18181818181818182,0.3333333333333333,0.125,99,0
+indian_liver,0.1,1,2,SMOTE,KNN,{'k_neighbors': 3},0.5256410256410257,0.625,0.625,0.625,99,0
+indian_liver,0.1,1,2,SMOTE,GNB,{'k_neighbors': 3},0.5155929038281979,0.3333333333333333,0.5,0.25,99,0
+indian_liver,0.1,1,2,SMOTE,MLP,{'k_neighbors': 3},0.5410509031198686,0.26666666666666666,0.2857142857142857,0.25,99,0
+indian_liver,0.1,1,2,ADASYN,LR,{'n_neighbors': 2},0.4802890011223345,0.2727272727272727,0.21428571428571427,0.375,101,0
+indian_liver,0.1,1,2,ADASYN,DT,{'n_neighbors': 5},0.4642857142857143,0.3333333333333333,0.3,0.375,102,0
+indian_liver,0.1,1,2,ADASYN,XGBoost,{'n_neighbors': 3},0.6224982746721878,0.46153846153846156,0.6,0.375,97,0
+indian_liver,0.1,1,2,ADASYN,RF,{'n_neighbors': 2},0.5571929824561404,0.3333333333333333,0.5,0.25,101,0
+indian_liver,0.1,1,2,ADASYN,KNN,{'n_neighbors': 2},0.4953652206154987,0.6666666666666666,0.6,0.75,101,0
+indian_liver,0.1,1,2,ADASYN,GNB,{'n_neighbors': 5},0.5185185185185185,0.3333333333333333,0.5,0.25,102,0
+indian_liver,0.1,1,2,ADASYN,MLP,{'n_neighbors': 3},0.4747474747474747,0.375,0.375,0.375,97,0
+indian_liver,0.1,1,2,Borderline SMOTE 1,LR,"{'k_neighbors': 5, 'm_neighbors': 10}",0.5833333333333333,0.21052631578947367,0.18181818181818182,0.25,99,0
+indian_liver,0.1,1,2,Borderline SMOTE 1,DT,"{'k_neighbors': 2, 'm_neighbors': 10}",0.5503030303030303,0.25,0.25,0.25,99,0
+indian_liver,0.1,1,2,Borderline SMOTE 1,XGBoost,"{'k_neighbors': 5, 'm_neighbors': 5}",0.5785599263860134,0.46153846153846156,0.6,0.375,99,0
+indian_liver,0.1,1,2,Borderline SMOTE 1,RF,"{'k_neighbors': 2, 'm_neighbors': 10}",0.5728900255754475,0.3333333333333333,0.5,0.25,99,0
+indian_liver,0.1,1,2,Borderline SMOTE 1,KNN,"{'k_neighbors': 5, 'm_neighbors': 10}",0.5419444444444445,0.5333333333333333,0.5714285714285714,0.5,99,0
+indian_liver,0.1,1,2,Borderline SMOTE 1,GNB,"{'k_neighbors': 2, 'm_neighbors': 10}",0.5240125035521455,0.3333333333333333,0.5,0.25,99,0
+indian_liver,0.1,1,2,Borderline SMOTE 1,MLP,"{'k_neighbors': 5, 'm_neighbors': 10}",0.5626289419392867,0.26666666666666666,0.2857142857142857,0.25,99,0
+indian_liver,0.1,1,2,Borderline SMOTE 2,LR,"{'k_neighbors': 5, 'm_neighbors': 5}",0.5754369087702421,0.2222222222222222,0.2,0.25,99,0
+indian_liver,0.1,1,2,Borderline SMOTE 2,DT,"{'k_neighbors': 2, 'm_neighbors': 10}",0.4998533122102916,0.5714285714285714,0.6666666666666666,0.5,99,0
+indian_liver,0.1,1,2,Borderline SMOTE 2,XGBoost,"{'k_neighbors': 2, 'm_neighbors': 10}",0.5744766505636071,0.5714285714285714,0.6666666666666666,0.5,99,0
+indian_liver,0.1,1,2,Borderline SMOTE 2,RF,"{'k_neighbors': 2, 'm_neighbors': 10}",0.5373737373737373,0.3333333333333333,0.5,0.25,99,0
+indian_liver,0.1,1,2,Borderline SMOTE 2,KNN,"{'k_neighbors': 3, 'm_neighbors': 5}",0.55947365683674,0.6666666666666666,0.7142857142857143,0.625,99,0
+indian_liver,0.1,1,2,Borderline SMOTE 2,GNB,"{'k_neighbors': 5, 'm_neighbors': 5}",0.5612535612535613,0.3333333333333333,0.5,0.25,99,0
+indian_liver,0.1,1,2,Borderline SMOTE 2,MLP,"{'k_neighbors': 5, 'm_neighbors': 10}",0.5626289419392867,0.26666666666666666,0.2857142857142857,0.25,99,0
+indian_liver,0.1,1,2,CaRTO[raw],LR,{'ratio': 0.6},0.5740740740740741,0.3076923076923077,0.4,0.25,46,0
+indian_liver,0.1,1,2,CaRTO[raw],DT,{'ratio': 0.6},0.45262626262626265,0.625,0.625,0.625,46,0
+indian_liver,0.1,1,2,CaRTO[raw],XGBoost,{'ratio': 0.6},0.5866666666666667,0.3333333333333333,0.5,0.25,46,0
+indian_liver,0.1,1,2,CaRTO[raw],RF,{'ratio': 0.6},0.49875816993464056,0.3333333333333333,0.5,0.25,46,0
+indian_liver,0.1,1,2,CaRTO[raw],KNN,{'ratio': 1.0},0.558215850258861,0.47058823529411764,0.4444444444444444,0.5,99,0
+indian_liver,0.1,1,2,CaRTO[raw],GNB,{'ratio': 0.3},0.543859649122807,0.3333333333333333,0.5,0.25,6,0
+indian_liver,0.1,1,2,CaRTO[raw],MLP,{'ratio': 0.3},0.5736563631300473,0.3333333333333333,0.5,0.25,6,0
+indian_liver,0.1,1,2,CaRTO[A_bili_first],LR,{'ratio': 0.6},0.6413255360623782,0.3333333333333333,0.5,0.25,46,0
+indian_liver,0.1,1,2,CaRTO[A_bili_first],DT,{'ratio': 0.3},0.5094043887147335,0.42857142857142855,0.5,0.375,6,0
+indian_liver,0.1,1,2,CaRTO[A_bili_first],XGBoost,{'ratio': 0.3},0.5108932461873639,0.3333333333333333,0.5,0.25,6,0
+indian_liver,0.1,1,2,CaRTO[A_bili_first],RF,{'ratio': 1.0},0.4909803921568628,0.46153846153846156,0.6,0.375,99,0
+indian_liver,0.1,1,2,CaRTO[A_bili_first],KNN,{'ratio': 1.0},0.48007895693730196,0.625,0.625,0.625,99,0
+indian_liver,0.1,1,2,CaRTO[A_bili_first],GNB,{'ratio': 0.3},0.5477582846003899,0.3333333333333333,0.5,0.25,6,0
+indian_liver,0.1,1,2,CaRTO[A_bili_first],MLP,{'ratio': 0.3},0.5736563631300473,0.3333333333333333,0.5,0.25,6,0
+indian_liver,0.1,1,2,CaRTO[B_injury_first],LR,{'ratio': 0.6},0.652218782249742,0.3333333333333333,0.5,0.25,46,0
+indian_liver,0.1,1,2,CaRTO[B_injury_first],DT,{'ratio': 0.3},0.42607105538140017,0.25,0.25,0.25,6,0
+indian_liver,0.1,1,2,CaRTO[B_injury_first],XGBoost,{'ratio': 0.3},0.4659197012138188,0.3333333333333333,0.5,0.25,6,0
+indian_liver,0.1,1,2,CaRTO[B_injury_first],RF,{'ratio': 1.0},0.5143019943019943,0.3333333333333333,0.5,0.25,99,0
+indian_liver,0.1,1,2,CaRTO[B_injury_first],KNN,{'ratio': 1.0},0.5048928527189397,0.5333333333333333,0.5714285714285714,0.5,99,0
+indian_liver,0.1,1,2,CaRTO[B_injury_first],GNB,{'ratio': 0.3},0.5477582846003899,0.3333333333333333,0.5,0.25,6,0
+indian_liver,0.1,1,2,CaRTO[B_injury_first],MLP,{'ratio': 0.3},0.6085769980506823,0.3333333333333333,0.5,0.25,6,0
+indian_liver,0.1,1,2,CaRTO[C_synth_first],LR,{'ratio': 0.6},0.5641325536062378,0.3333333333333333,0.5,0.25,46,0
+indian_liver,0.1,1,2,CaRTO[C_synth_first],DT,{'ratio': 0.3},0.4222138015241464,0.25,0.25,0.25,6,0
+indian_liver,0.1,1,2,CaRTO[C_synth_first],XGBoost,{'ratio': 0.6},0.5275972540045767,0.3076923076923077,0.4,0.25,46,0
+indian_liver,0.1,1,2,CaRTO[C_synth_first],RF,{'ratio': 1.0},0.5292592592592593,0.42857142857142855,0.5,0.375,99,0
+indian_liver,0.1,1,2,CaRTO[C_synth_first],KNN,{'ratio': 1.0},0.5634982301648969,0.42857142857142855,0.5,0.375,99,0
+indian_liver,0.1,1,2,CaRTO[C_synth_first],GNB,{'ratio': 0.3},0.5477582846003899,0.3333333333333333,0.5,0.25,6,0
+indian_liver,0.1,1,2,CaRTO[C_synth_first],MLP,{'ratio': 0.3},0.5736563631300473,0.3333333333333333,0.5,0.25,6,0
+indian_liver,0.1,1,2,CaRTO[D_A_reversed],LR,{'ratio': 0.6},0.6159844054580897,0.3333333333333333,0.5,0.25,46,0
+indian_liver,0.1,1,2,CaRTO[D_A_reversed],DT,{'ratio': 0.3},0.48631636562671043,0.25,0.25,0.25,6,0
+indian_liver,0.1,1,2,CaRTO[D_A_reversed],XGBoost,{'ratio': 0.6},0.5223978919631093,0.42857142857142855,0.5,0.375,46,0
+indian_liver,0.1,1,2,CaRTO[D_A_reversed],RF,{'ratio': 0.6},0.5061111111111112,0.3076923076923077,0.4,0.25,46,0
+indian_liver,0.1,1,2,CaRTO[D_A_reversed],KNN,{'ratio': 1.0},0.5516083916083916,0.42857142857142855,0.5,0.375,99,0
+indian_liver,0.1,1,2,CaRTO[D_A_reversed],GNB,{'ratio': 0.3},0.5477582846003899,0.3333333333333333,0.5,0.25,6,0
+indian_liver,0.1,1,2,CaRTO[D_A_reversed],MLP,{'ratio': 0.3},0.6085769980506823,0.3333333333333333,0.5,0.25,6,0
+indian_liver,0.1,1,2,CaRTO[placebo_swap],LR,{'ratio': 0.6},0.5935185185185186,0.3076923076923077,0.4,0.25,46,0
+indian_liver,0.1,1,2,CaRTO[placebo_swap],DT,{'ratio': 1.0},0.4438470728793309,0.42105263157894735,0.36363636363636365,0.5,99,0
+indian_liver,0.1,1,2,CaRTO[placebo_swap],XGBoost,{'ratio': 1.0},0.5427272727272727,0.47058823529411764,0.4444444444444444,0.5,99,0
+indian_liver,0.1,1,2,CaRTO[placebo_swap],RF,{'ratio': 1.0},0.5234567901234568,0.375,0.375,0.375,99,0
+indian_liver,0.1,1,2,CaRTO[placebo_swap],KNN,{'ratio': 0.6},0.5186880244088482,0.375,0.375,0.375,46,0
+indian_liver,0.1,1,2,CaRTO[placebo_swap],GNB,{'ratio': 0.3},0.5380116959064327,0.3333333333333333,0.5,0.25,6,0
+indian_liver,0.1,1,2,CaRTO[placebo_swap],MLP,{'ratio': 0.3},0.6194702442380461,0.3333333333333333,0.5,0.25,6,0
+indian_liver,0.1,1,2,Flip placebo,LR,{'ratio': 0.6},0.6254901960784314,0.3333333333333333,0.5,0.25,46,0
+indian_liver,0.1,1,2,Flip placebo,DT,{'ratio': 1.0},0.417184265010352,0.3076923076923077,0.4,0.25,99,0
+indian_liver,0.1,1,2,Flip placebo,XGBoost,{'ratio': 0.6},0.5611594202898551,0.2857142857142857,0.3333333333333333,0.25,46,0
+indian_liver,0.1,1,2,Flip placebo,RF,{'ratio': 0.3},0.5105263157894736,0.18181818181818182,0.3333333333333333,0.125,6,0
+indian_liver,0.1,1,2,Flip placebo,KNN,{'ratio': 0.6},0.44913419913419916,0.42857142857142855,0.5,0.375,46,0
+indian_liver,0.1,1,2,Flip placebo,GNB,{'ratio': 0.3},0.5263157894736842,0.3333333333333333,0.5,0.25,6,0
+indian_liver,0.1,1,2,Flip placebo,MLP,{'ratio': 0.3},0.5699346405228758,0.3333333333333333,0.5,0.25,6,0

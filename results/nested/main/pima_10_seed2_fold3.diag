@@ -1,0 +1,13 @@
+dataset,pct,seed,fold,method,closer_maj,rel_dist,n
+pima,0.1,2,3,Real held-out positives,80.0,1.6172134735119696,5
+pima,0.1,2,3,SMOTE,11.609498680738787,1.0179980102482111,379
+pima,0.1,2,3,ADASYN,10.569105691056912,1.0662776969730823,369
+pima,0.1,2,3,Borderline SMOTE 1,5.277044854881266,1.1259553382258258,379
+pima,0.1,2,3,Borderline SMOTE 2,0.0,1.3940673143496682,379
+pima,0.1,2,3,CaRTO[raw],100.0,0.36866223570368345,379
+pima,0.1,2,3,CaRTO[A_min_cause],100.0,0.34653409590681883,379
+pima,0.1,2,3,CaRTO[B_adiposity],100.0,0.0,379
+pima,0.1,2,3,CaRTO[C_adip_pres],100.0,0.0,379
+pima,0.1,2,3,CaRTO[D_A_reversed],100.0,0.13892001121332456,379
+pima,0.1,2,3,CaRTO[placebo_swap],100.0,0.0,379
+pima,0.1,2,3,Flip placebo,100.0,0.0,379

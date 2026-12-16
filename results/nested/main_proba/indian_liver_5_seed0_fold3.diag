@@ -1,0 +1,13 @@
+dataset,pct,seed,fold,method,closer_maj,rel_dist,n
+indian_liver,0.05,0,3,Real held-out positives,100.0,1.6197125955108074,4
+indian_liver,0.05,0,3,SMOTE,20.689655172413794,1.3009510747196062,116
+indian_liver,0.05,0,3,ADASYN,20.833333333333336,1.1737125338273893,120
+indian_liver,0.05,0,3,Borderline SMOTE 1,16.379310344827587,1.7530152086296655,116
+indian_liver,0.05,0,3,Borderline SMOTE 2,0.0,2.4153562107303976,116
+indian_liver,0.05,0,3,CaRTO[raw],100.0,0.17769608399545012,116
+indian_liver,0.05,0,3,CaRTO[A_bili_first],100.0,0.5382561467773505,116
+indian_liver,0.05,0,3,CaRTO[B_injury_first],95.6896551724138,1.1280868697041027,116
+indian_liver,0.05,0,3,CaRTO[C_synth_first],94.82758620689656,0.9241680567582218,116
+indian_liver,0.05,0,3,CaRTO[D_A_effects_reversed],94.82758620689656,1.0645983763854694,116
+indian_liver,0.05,0,3,CaRTO[placebo_swap],99.13793103448276,0.6631016354396181,116
+indian_liver,0.05,0,3,Flip placebo,100.0,0.0,116
